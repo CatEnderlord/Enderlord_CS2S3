@@ -1,0 +1,18 @@
+[{
+  "name":"event-listener",
+  "image":"514554394765.dkr.ecr.us-east-1.amazonaws.com/event-listener:v9",
+  "essential":true,
+  "portMappings":[{"containerPort":8000,"hostPort":8000,"protocol":"tcp"}],
+  "environment":[
+    {"name":"QUEUE_URL","value":"https://sqs.us-east-1.amazonaws.com/514554394765/dev-soar-events"},
+    {"name":"LOG_LEVEL","value":"INFO"}
+  ],
+  "logConfiguration":{
+    "logDriver":"awslogs",
+    "options":{
+      "awslogs-group":"/ecs/soar",
+      "awslogs-region":"us-east-1",
+      "awslogs-stream-prefix":"event-listener"
+    }
+  }
+}]

@@ -1,0 +1,77 @@
+{
+  "timestamp": "2026-04-14T23:43:21.970774",
+  "total_duration": 43.196054,
+  "summary": {
+    "total": 8,
+    "passed": 7,
+    "failed": 0,
+    "skipped": 1,
+    "timeout": 0,
+    "errors": 0
+  },
+  "tests": [
+    {
+      "script": "quick_test.py",
+      "status": "PASSED",
+      "exit_code": 0,
+      "duration": 4.56427,
+      "stdout": "Testing Lambda with VPC endpoint ingress fix...\n\u2713 Execution time: 3.56s\n\u2713 Status Code: 200\n\u2713 Response message: IP blocked successfully\n\u2713 IP: 10.0.3.216\n\n\u2705 SUCCESS! Lambda executed quickly without timeout!\n\u2705 IP blocking workflow is now working!\n",
+      "stderr": ""
+    },
+    {
+      "script": "test_blocking_ip.py",
+      "status": "PASSED",
+      "exit_code": 0,
+      "duration": 18.772898,
+      "stdout": "     AWS Console > SNS > Topics\n  5. View Lambda logs:\n     AWS Console > CloudWatch > Log Groups > /aws/lambda/dev-soar-block-ip-action\n  6. Command to directly invoke Block IP Lambda:\n     curl -X POST https://rouqebj3i7qpim6nwx6gt4qfzq0bgoln.lambda-url.us-east-1.on.aws/ \\\n          -H 'Content-Type: application/json' \\\n          -d '{\"action\": \"block\", \"ip_address\": \"10.0.3.216\", \"service\": \"grafana\", \"reason\": \"test\"}'\n\n======================================================================\n\n",
+      "stderr": "2026-04-14 23:43:27,747 - INFO - Found credentials in shared credentials file: ~/.aws/credentials\n"
+    },
+    {
+      "script": "test_listener.py",
+      "status": "SKIPPED",
+      "reason": "File not found",
+      "duration": 0,
+      "exit_code": null
+    },
+    {
+      "script": "test_rule_engine.py",
+      "status": "PASSED",
+      "exit_code": 0,
+      "duration": 0.104378,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "script": "test_with_logging.py",
+      "status": "PASSED",
+      "exit_code": 0,
+      "duration": 6.106359,
+      "stdout": "e054c14882535\n  [INFO]\t2026-04-14T21:43:32.356Z\t2961a3ef-d529-4e0d-b3b8-12d9f91aab50\tIP 10.0.3.216 is already blocked in NACL acl-0371e054c14882535\n  [ERROR]\t2026-04-14T21:43:32.356Z\t2961a3ef-d529-4e0d-b3b8-12d9f91aab50\tError updating NACL: cannot access local variable 'success' where it is not asso\n  [INFO]\t2026-04-14T21:43:32.379Z\t2961a3ef-d529-4e0d-b3b8-12d9f91aab50\tPublished block notification to SNS: ae1dfcfa-4247-5975-9ecc-9ea2f5032ce3\n  END RequestId: 2961a3ef-d529-4e0d-b3b8-12d9f91aab50\n",
+      "stderr": ""
+    },
+    {
+      "script": "full_test.py",
+      "status": "PASSED",
+      "exit_code": 0,
+      "duration": 3.998675,
+      "stdout": "ecent Log Events:\n  [INFO]\t2026-04-14T21:43:32.356Z\t2961a3ef-d529-4e0d-b3b8-12d9f91aab50\tIP 10.0.3.216 is already blocked in NACL acl-0371e054c14882535\n  [ERROR]\t2026-04-14T21:43:32.356Z\t2961a3ef-d529-4e0d-b3b8-12d9f91aab50\tError updating NACL: cannot access local variable 'success' where it is not associated with a value\nTraceback (most recent call la\n  [INFO]\t2026-04-14T21:43:32.379Z\t2961a3ef-d529-4e0d-b3b8-12d9f91aab50\tPublished block notification to SNS: ae1dfcfa-4247-5975-9ecc-9ea2f5032ce3\n",
+      "stderr": ""
+    },
+    {
+      "script": "final_test.py",
+      "status": "PASSED",
+      "exit_code": 0,
+      "duration": 2.754194,
+      "stdout": "\ud83e\uddea Testing Lambda after ZIP structure fix...\n\n\u2713 Lambda Response:\n{\n  \"statusCode\": 200,\n  \"body\": \"{\\\"message\\\": \\\"IP blocked successfully\\\", \\\"ip\\\": \\\"203.0.113.250\\\", \\\"auto_unblock_hours\\\": 5, \\\"notification\\\": \\\"Email alert sent\\\"}\"\n}\n\n\u2705 SUCCESS! Lambda is now executing the handler code!\n\ud83d\udce7 Email should be sent to prodanalexia340@gmail.com via SNS\n",
+      "stderr": ""
+    },
+    {
+      "script": "test_after_redeploy.py",
+      "status": "PASSED",
+      "exit_code": 0,
+      "duration": 6.890214,
+      "stdout": "40-9e8d-2bbfe215541f\tIP 203.0.113.87 is already blocked in NACL acl-0371\n   [ERROR]\t2026-04-14T21:43:55.604Z\tec4386db-aea2-4440-9e8d-2bbfe215541f\tError updating NACL: cannot access local variable \n   [INFO]\t2026-04-14T21:43:55.619Z\tec4386db-aea2-4440-9e8d-2bbfe215541f\tPublished block notification to SNS: 9bceda1a-9c25-\n   END RequestId: ec4386db-aea2-4440-9e8d-2bbfe215541f\n   REPORT RequestId: ec4386db-aea2-4440-9e8d-2bbfe215541f\tDuration: 591.70 ms\tBilled Duration: 592 ms\tMemory Size: 256 MB\tM\n",
+      "stderr": ""
+    }
+  ]
+}

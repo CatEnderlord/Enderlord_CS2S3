@@ -1,0 +1,84 @@
+﻿{
+    "family": "rule-engine",
+    "networkMode": "awsvpc",
+    "requiresCompatibilities": ["FARGATE"],
+    "cpu": "256",
+    "memory": "512",
+    "containerDefinitions": [
+        {
+            "name": "rule-engine",
+            "image": "514554394765.dkr.ecr.us-east-1.amazonaws.com/rule-engine:v8",
+            "cpu": 0,
+            "portMappings": [
+                {
+                    "containerPort": 8001,
+                    "protocol": "tcp"
+                }
+            ],
+            "essential": true,
+            "environment": [
+                {
+                    "name": "QUEUE_URL",
+                    "value": "https://sqs.us-east-1.amazonaws.com/514554394765/dev-soar-events"
+                },
+                {
+                    "name": "LOG_LEVEL",
+                    "value": "INFO"
+                },
+                {
+                    "name": "SNS_TOPIC_ARN",
+                    "value": "arn:aws:sns:us-east-1:514554394765:dev-soar-alerts"
+                },
+                {
+                    "name": "PORT",
+                    "value": "8001"
+                }
+            ],
+            "mountPoints": [],
+            "volumesFrom": [],
+            "logConfiguration": {
+                "logDriver": "awslogs",
+                "options": {
+                    "awslogs-group": "/ecs/soar",
+                    "awslogs-region": "us-east-1",
+                    "awslogs-stream-prefix": "rule-engine"
+                }
+            },
+            "systemControls": []
+        }
+    ],
+    "taskRoleArn": "arn:aws:iam::514554394765:role/dev-ecs-task-role",
+    "executionRoleArn": "arn:aws:iam::514554394765:role/dev-ecs-task-execution-role",
+    "volumes": [],
+    "status": "ACTIVE",
+    "requiresAttributes": [
+        {
+            "name": "com.amazonaws.ecs.capability.logging-driver.awslogs"
+        },
+        {
+            "name": "ecs.capability.execution-role-awslogs"
+        },
+        {
+            "name": "com.amazonaws.ecs.capability.ecr-auth"
+        },
+        {
+            "name": "com.amazonaws.ecs.capability.docker-remote-api.1.19"
+        },
+        {
+            "name": "com.amazonaws.ecs.capability.task-iam-role"
+        },
+        {
+            "name": "ecs.capability.execution-role-ecr-pull"
+        },
+        {
+            "name": "com.amazonaws.ecs.capability.docker-remote-api.1.18"
+        },
+        {
+            "name": "ecs.capability.task-eni"
+        }
+    ],
+    "placementConstraints": [],
+    "compatibilities": ["EC2", "MANAGED_INSTANCES", "FARGATE"],
+    "registeredAt": 1775118557.659,
+    "registeredBy": "arn:aws:iam::514554394765:user/Developer_Enderlord"
+}

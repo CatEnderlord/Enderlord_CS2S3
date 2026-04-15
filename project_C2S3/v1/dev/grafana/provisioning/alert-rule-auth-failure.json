@@ -1,0 +1,124 @@
+{
+  "apiVersion": 1,
+  "groups": [
+    {
+      "name": "IP Blocking Rules",
+      "orgId": 1,
+      "folder": "SOAR Alerts",
+      "interval": "5m",
+      "rules": [
+        {
+          "uid": "auth-failure-block-ip",
+          "title": "Block IPs on Grafana Auth Failures",
+          "condition": "B",
+          "data": [
+            {
+              "refId": "A",
+              "queryType": "",
+              "relativeTimeRange": {
+                "from": 300,
+                "to": 0
+              },
+              "datasourceUid": "CloudWatch",
+              "model": {
+                "expression": "filter @message like /password-auth/ | parse @message \"* remote_addr=* *\" as prefix, remote_addr, suffix | stats count(*) as failures by remote_addr",
+                "id": "A",
+                "logGroupNames": [
+                  "/aws/grafana/dev"
+                ],
+                "queryMode": "Logs",
+                "refId": "A",
+                "region": "us-east-1"
+              }
+            },
+            {
+              "refId": "B",
+              "queryType": "",
+              "expression": "$A > 3",
+              "datasourceUid": "-100",
+              "conditions": [
+                {
+                  "evaluator": {
+                    "params": [
+                      3
+                    ],
+                    "type": "gt"
+                  },
+                  "operator": {
+                    "type": "and"
+                  },
+                  "query": {
+                    "params": [
+                      "A"
+                    ]
+                  },
+                  "reducer": {
+                    "params": [],
+                    "type": "avg"
+                  },
+                  "type": "query"
+                }
+              ],
+              "reducer": "avg",
+              "type": "reduce"
+            }
+          ],
+          "noDataState": "NoData",
+          "execErrState": "Alerting",
+          "for": "0m",
+          "withoutAnnotations": false,
+          "annotations": {
+            "description": "Detected {{ $values.B }} failed authentication attempts. Triggering IP block on source.",
+            "runbook_url": "https://wiki.internal/runbooks/ip-blocking",
+            "summary": "Grafana Authentication Failure - IP Blocking Triggered"
+          },
+          "labels": {
+            "severity": "high",
+            "team": "security",
+            "action": "block-ip"
+          },
+          "notificationUid": "",
+          "notificationUids": ["block-ip-webhook"]
+        },
+        {
+          "uid": "query-unblock-expired-ips",
+          "title": "Query and Unblock Expired IPs (5 hours)",
+          "condition": "B",
+          "data": [
+            {
+              "refId": "A",
+              "queryType": "",
+              "relativeTimeRange": {
+                "from": 600,
+                "to": 0
+              },
+              "datasourceUid": "CloudWatch",
+              "expression": "SELECT source_ip, block_timestamp FROM SCHEMA(\"${ENVIRONMENT}-blocked-ips\") WHERE (NOW() - block_timestamp) >= 18000",
+              "model": {}
+            },
+            {
+              "refId": "B",
+              "queryType": "",
+              "expression": "$A | count > 0",
+              "datasourceUid": "-100",
+              "type": "reduce"
+            }
+          ],
+          "noDataState": "NoData",
+          "execErrState": "Alerting",
+          "for": "1m",
+          "annotations": {
+            "description": "Found {{ $values.A }} IPs eligible for unblocking (5-hour timeout met)",
+            "summary": "Query and Unblock Expired IPs"
+          },
+          "labels": {
+            "severity": "info",
+            "team": "security",
+            "action": "query-unblock"
+          },
+          "notificationUids": []
+        }
+      ]
+    }
+  ]
+}

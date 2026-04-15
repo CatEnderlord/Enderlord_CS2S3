@@ -1,0 +1,48 @@
+﻿{
+    "events": [
+        {
+            "logStreamName": "2026/04/12/[$LATEST]e9496f44ffcb4cd1a40b440d795a9d8c",
+            "timestamp": 1775968995738,
+            "message": "INIT_START Runtime Version: python:3.11.mainlinev2.v6\tRuntime Version ARN: arn:aws:lambda:us-east-1::runtime:2dd1508137b11c824261f6af3f20ff8cb0ab84db8fe5f0e6a7301b8909985890\n",
+            "ingestionTime": 1775969002635,
+            "eventId": "39605432054443456216059546997853078917907236436530429952"
+        },
+        {
+            "logStreamName": "2026/04/12/[$LATEST]e9496f44ffcb4cd1a40b440d795a9d8c",
+            "timestamp": 1775968996123,
+            "message": "[INFO]\t2026-04-12T04:43:16.123Z\t\tFound credentials in environment variables.\n",
+            "ingestionTime": 1775969002635,
+            "eventId": "39605432063029243117493836907344330452876855616332890113"
+        },
+        {
+            "logStreamName": "2026/04/12/[$LATEST]e9496f44ffcb4cd1a40b440d795a9d8c",
+            "timestamp": 1775968996389,
+            "message": "START RequestId: c7af48f4-c4d1-4c37-9e1d-c773486ed03f Version: $LATEST\n",
+            "ingestionTime": 1775969002635,
+            "eventId": "39605432068961241340302982662992831513401319776923680770"
+        },
+        {
+            "logStreamName": "2026/04/12/[$LATEST]e9496f44ffcb4cd1a40b440d795a9d8c",
+            "timestamp": 1775968996389,
+            "message": "[INFO]\t2026-04-12T04:43:16.389Z\tc7af48f4-c4d1-4c37-9e1d-c773486ed03f\tReceived event: {\"action\": \"block\", \"ip_address\": \"10.0.9.75\", \"description\": \"Blocked by Grafana Automated Alert\"}\n",
+            "ingestionTime": 1775969002635,
+            "eventId": "39605432068961241340302982662992831513401319776923680771"
+        },
+        {
+            "logStreamName": "2026/04/12/[$LATEST]e9496f44ffcb4cd1a40b440d795a9d8c",
+            "timestamp": 1775968996389,
+            "message": "[INFO]\t2026-04-12T04:43:16.389Z\tc7af48f4-c4d1-4c37-9e1d-c773486ed03f\tStarting database connection for IP: 10.0.9.75\n",
+            "ingestionTime": 1775969002635,
+            "eventId": "39605432068961241340302982662992831513401319776923680772"
+        },
+        {
+            "logStreamName": "2026/04/12/[$LATEST]e9496f44ffcb4cd1a40b440d795a9d8c",
+            "timestamp": 1775968996389,
+            "message": "[INFO]\t2026-04-12T04:43:16.389Z\tc7af48f4-c4d1-4c37-9e1d-c773486ed03f\tRetrieving secrets from: arn:aws:secretsmanager:us-east-1:158449848419:secret:dev/rds/credentials-v99Hq1\n",
+            "ingestionTime": 1775969002635,
+            "eventId": "39605432068961241340302982662992831513401319776923680773"
+        },
+        {
+            "logStreamName": "2026/04/12/[$LATEST]e9496f44ffcb4cd1a40b440d795a9d8c",
+            "timestamp": 1775968996509,
+            "message": 

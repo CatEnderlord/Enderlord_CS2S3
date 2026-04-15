@@ -1,0 +1,3 @@
+﻿FROM public.ecr.aws/docker/library/python:3.11-slim
+EXPOSE 8000
+CMD python3 -c "import http.server; class H(http.server.BaseHTTPRequestHandler):\n def do_GET(s):\n  s.send_response(200)\n  s.send_header('Content-type','text/plain')\n  s.end_headers()\n  s.wfile.write(b'event-listener OK')\n http.server.HTTPServer(('0.0.0.0', 8000), H).serve_forever()"

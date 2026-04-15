@@ -1,0 +1,21 @@
+{
+    "executionRoleArn":  "arn:aws:iam::514554394765:role/dev-ecs-task-execution-role",
+    "networkMode":  "awsvpc",
+    "cpu":  "256",
+    "requiresCompatibilities":  [
+                                    "FARGATE"
+                                ],
+    "containerDefinitions":  [
+                                 {
+                                     "name":  "event-listener",
+                                     "logConfiguration":  "System.Collections.Hashtable",
+                                     "environment":  "System.Collections.Hashtable System.Collections.Hashtable",
+                                     "essential":  true,
+                                     "image":  "514554394765.dkr.ecr.us-east-1.amazonaws.com/event-listener:v6",
+                                     "portMappings":  "System.Collections.Hashtable"
+                                 }
+                             ],
+    "family":  "event-listener",
+    "taskRoleArn":  "arn:aws:iam::514554394765:role/dev-ecs-task-role",
+    "memory":  "512"
+}

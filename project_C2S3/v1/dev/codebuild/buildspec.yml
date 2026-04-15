@@ -1,0 +1,47 @@
+version: 0.2
+
+phases:
+  pre_build:
+    commands:
+      - echo "Setting up build environment..."
+      - AWS_ACCOUNT_ID=$AWS_ACCOUNT_ID
+      - AWS_REGION=$AWS_REGION
+      - REPOSITORY_URI_LISTENER=$AWS_ACCOUNT_ID.dkr.ecr.$AWS_REGION.amazonaws.com/event-listener
+      - REPOSITORY_URI_ENGINE=$AWS_ACCOUNT_ID.dkr.ecr.$AWS_REGION.amazonaws.com/rule-engine
+      - IMAGE_TAG=latest
+      - VERSION_TAG="v${CODEBUILD_BUILD_NUMBER}"
+      - echo "Building with tags - latest and $VERSION_TAG"
+      - echo "Logging in to Amazon ECR..."
+      - aws ecr get-login-password --region $AWS_REGION | docker login --username AWS --password-stdin $AWS_ACCOUNT_ID.dkr.ecr.$AWS_REGION.amazonaws.com
+      - echo "Cloning/Updating source code..."
+      - test -d /tmp/soar-source && (cd /tmp/soar-source && git pull) || (mkdir -p /tmp/soar-source && cd /tmp/soar-source && git clone --depth 1 https://github.com/example/repo.git . 2>/dev/null || echo "Using local code")
+
+  build:
+    commands:
+      - echo "Building event-listener image..."
+      - cd v1/soar-app/event-listener
+      - docker build -t $REPOSITORY_URI_LISTENER:$IMAGE_TAG -t $REPOSITORY_URI_LISTENER:$VERSION_TAG .
+      - cd ../../..
+      - echo "Building rule-engine image..."
+      - cd v1/soar-app/rule-engine
+      - docker build -t $REPOSITORY_URI_ENGINE:$IMAGE_TAG -t $REPOSITORY_URI_ENGINE:$VERSION_TAG .
+      - cd ../../..
+
+  post_build:
+    commands:
+      - echo "Pushing Docker images to ECR with both latest and versioned tags..."
+      - docker push $REPOSITORY_URI_LISTENER:$IMAGE_TAG
+      - docker push $REPOSITORY_URI_LISTENER:$VERSION_TAG
+      - docker push $REPOSITORY_URI_ENGINE:$IMAGE_TAG
+      - docker push $REPOSITORY_URI_ENGINE:$VERSION_TAG
+      - echo "Docker images pushed to ECR successfully!"
+      - printf '[{"name":"event-listener","imageUri":"%s"},{"name":"rule-engine","imageUri":"%s"}]' $REPOSITORY_URI_LISTENER:$VERSION_TAG $REPOSITORY_URI_ENGINE:$VERSION_TAG > images.json
+      - cat images.json
+
+artifacts:
+  files:
+    - images.json
+
+cache:
+  paths:
+    - '/root/.docker/**/*'

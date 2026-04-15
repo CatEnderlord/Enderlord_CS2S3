@@ -1,0 +1,449 @@
+[0m] Created slice [0;1;39mUser and Session Slice[0m.
+[    3.985532] systemd[1]: Started Forward Password Requests to Wall Directory Watch.
+[[0;32m  OK  [0m] Started [0;1;39mForward Password Rùuests to Wall Directory Watch[0m.
+[    3.996414] systemd[1]: Set up automount Arbitrary Executable File Formats File System Automount Point.
+[[0;32m  OK  [0m] Set up automount [0;1;39mArbitraryùs File System Automount Point[0m.
+[    4.008307] systemd[1]: Reached target User and Group Name Lookups.
+[[0;32m  OK  [0m] Reached target [0;1;39mUser and Group Name Lookups[0m.
+[    4.015775] systemd[1]: Reached target Slices.
+[[0;32m  OK  [0m] Reached target [0;1;39mSlices[0m.
+[    4.022002] systemd[1]: Reached target Mounting snaps.
+[[0;32m  OK  [0m] Reached target [0;1;39mMounting snaps[0m.
+[    4.028456] systemd[1]: Reached target Swap.
+[[0;32m  OK  [0m] Reached target [0;1;39mSwap[0m.
+[    4.034415] systemd[1]: Listening on Device-mapper event daemon FIFOs.
+[[0;32m  OK  [0m] Listening on [0;1;39mDevice-mapper event daemon FIFOs[0m.
+[    4.042351] systemd[1]: Listening on LVM2 poll daemon socket.
+[[0;32m  OK  [0m] Listening on [0;1;39mLVM2 poll daemon socket[0m.
+[    4.049258] systemd[1]: Listening on multipathd control socket.
+[[0;32m  OK  [0m] Listening on [0;1;39mmultipathd control socket[0m.
+[    4.056722] systemd[1]: Listening on Syslog Socket.
+[[0;32m  OK  [0m] Listening on [0;1;39mSyslog Socket[0m.
+[    4.063205] systemd[1]: Listening on fsck to fsckd communication Socket.
+[[0;32m  OK  [0m] Listening on [0;1;39mfsck to fsckd communication Socket[0m.
+[    4.070870] systemd[1]: Listening on initctl Compatibility Named Pipe.
+[[0;32m  OK  [0m] Listening on [0;1;39minitctl Compatibility Named Pipe[0m.
+[    4.078512] systemd[1]: Listening on Journal Audit Socket.
+[[0;32m  OK  [0m] Listening on [0;1;39mJournal Audit Socket[0m.
+[    4.085232] systemd[1]: Listening on Journal Socket (/dev/log).
+[[0;32m  OK  [0m] Listening on [0;1;39mJournal Socket (/dev/log)[0m.
+[    4.092252] systemd[1]: Listening on Journal Socket.
+[[0;32m  OK  [0m] Listening on [0;1;39mJournal Socket[0m.
+[    4.098594] systemd[1]: Listening on Network Service Netlink Socket.
+[[0;32m  OK  [0m] Listening on [0;1;39mNetwork Service Netlink Socket[0m.
+[    4.105905] systemd[1]: Listening on udev Control Socket.
+[[0;32m  OK  [0m] Listening on [0;1;39mudev Control Socket[0m.
+[    4.112616] systemd[1]: Listening on udev Kernel Socket.
+[[0;32m  OK  [0m] Listening on [0;1;39mudev Kernel Socket[0m.
+[    4.120112] systemd[1]: Mounting Huge Pages File System...
+         Mounting [0;1;39mHuge Pages File System[0m...
+[    4.128372] systemd[1]: Mounting POSIX Message Queue File System...
+         Mounting [0;1;39mPOSIX Message Queue File System[0m...
+[    4.137766] systemd[1]: Mounting Kernel Debug File System...
+         Mounting [0;1;39mKernel Debug File System[0m...
+[    4.146365] systemd[1]: Mounting Kernel Trace File System...
+         Mounting [0;1;39mKernel Trace File System[0m...
+[    4.156278] systemd[1]: Starting Journal Service...
+         Starting [0;1;39mJournal Service[0m...
+[    4.165868] systemd[1]: Starting Set the console keyboard layout...
+         Starting [0;1;39mSet the console keyboard layout[0m...
+[    4.175067] systemd[1]: Starting Create list of static device nodes for the current kernel...
+         Starting [0;1;39mCreate list of stùodes for the current kernel[0m...
+[    4.189058] systemd[1]: Starting Monitoring of LVM2 mirrors, snapshots etc. using dmeventd or progress polling...
+         Starting [0;1;39mMonitoring of LVMùmeventd or progress polling[0m...
+[    4.214918] systemd[1]: Starting Load Kernel Module chromeos_pstore...
+         Starting [0;1;39mLoad Kernel Module chromeos_pstore[0m...
+[    4.226608] systemd[1]: Starting Load Kernel Module drm...
+         Starting [0;1;39mLoad Kernel Module drm[0m...
+[    4.243157] systemd[1]: Starting Load Kernel Module efi_pstore...
+         Starting [0;1;39mLoad Kernel Module efi_pstore[0m...
+[    4.254248] systemd[1]: Starting Load Kernel Module pstore_blk...
+         Starting [0;1;39mLoad Kernel Module pstore_blk[0m...
+[    4.281677] systemd[1]: Starting Load Kernel Module pstore_zone...
+         Starting [0;1;39mLoad Kernel Module pstore_zone[0m...
+[    4.302978] systemd[1]: Starting Load Kernel Module ramoops...
+         Starting [0;1;39mLoad Kernel Module ramoops[0m...
+[    4.314519] systemd[1]: Condition check resulted in OpenVSwitch configuration for cleanup being skipped.
+[    4.326313] systemd[1]: Condition check resulted in Set Up Additional Binary Formats being skipped.
+[    4.337857] systemd[1]: Starting File System Check on Root Device...
+         Starting [0;1;39mFile System Check on Root Device[0m...
+[    4.352672] systemd[1]: Starting Load Kernel Modules...
+         Starting [0;1;39mLoad Kernel Modules[0m...
+[    4.361399] systemd[1]: Starting udev Coldplug all Devices...
+         Starting [0;1;39mudev Coldplug all Devices[0m...
+[    4.375951] systemd[1]: Starting Uncomplicated firewall...
+         Starting [0;1;39mUncomplicated firewall[0m...
+[    4.388593] systemd[1]: Started Journal Service.
+[[0;32m  OK  [0m] Started [0;1;39mJournal Service[0m.
+[[0;32m  OK  [0m] Mounted [0;1;39mHuge Pages File System[0m.
+[[0;32m  OK  [0m] Mounted [0;1;39mPOSIX Message Queue File System[0m.
+[[0;32m  OK  [0m] Mounted [0;1;39mKernel Debug File System[0m.
+[[0;32m  OK  [0m] Mounted [0;1;39mKernel Trace File System[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mCreate list of stù nodes for the current kernel[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mLoad Kernel Module chromeos_pstore[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mLoad Kernel Module drm[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mLoad Kernel Module efi_pstore[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mLoad Kernel Module pstore_blk[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mLoad Kernel Module pstore_zone[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mLoad Kernel Module ramoops[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mFile System Check on Root Device[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mUncomplicated firewall[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mSet the console keyboard layout[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mLoad Kernel Modules[0m.
+         Mounting [0;1;39mFUSE Control File System[0m...
+         Mounting [0;1;39mKernel Configuration File System[0m...
+[[0;32m  OK  [0m] Started [0;1;39mFile System Check Daemon to report status[0m.
+         Starting [0;1;39mRemount Root and Kernel File Systems[0m...
+         Starting [0;1;39mApply Kernel Variables[0m...
+[[0;32m  OK  [0m] Mounted [0;1;39mFUSE Control File System[0m.
+[[0;32m  OK  [0m] Mounted [0;1;39mKernel Configuration File System[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mudev Coldplug all Devices[0m.
+         Starting [0;1;39mudev Wait for Complete Device Initialization[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mApply Kernel Variables[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mRemount Root and Kernel File Systems[0m.
+         Starting [0;1;39mFlush Journal to Persistent Storage[0m...
+         Starting [0;1;39mLoad/Save Random Seed[0m...
+         Starting [0;1;39mCreate System Users[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mLoad/Save Random Seed[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mFlush Journal to Persistent Storage[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mCreate System Users[0m.
+         Starting [0;1;39mCreate Static Device Nodes in /dev[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mCreate Static Device Nodes in /dev[0m.
+         Starting [0;1;39mudev Kernel Device Manager[0m...
+[[0;32m  OK  [0m] Started [0;1;39mudev Kernel Device Manager[0m.
+[[0;32m  OK  [0m] Started [0;1;39mDispatch Password ùts to Console Directory Watch[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mLocal Encrypted Volumes[0m.
+[[0;32m  OK  [0m] Found device [0;1;39m/dev/ttyS0[0m.
+[[0;32m  OK  [0m] Listening on [0;1;39mLoad/Save RF ùitch Status /dev/rfkill Watch[0m.
+         Mounting [0;1;39mArbitrary Executable File Formats File System[0m...
+[[0;32m  OK  [0m] Mounted [0;1;39mArbitrary Executable File Formats File System[0m.
+[[0;32m  OK  [0m] Found device [0;1;39mAmazon Elastic Block Store UEFI[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mudev Wait for Complete Device Initialization[0m.
+         Starting [0;1;39mDevice-Mapper Multipath Device Controller[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mMonitoring of LVMù dmeventd or progress polling[0m.
+[[0;32m  OK  [0m] Started [0;1;39mDevice-Mapper Multipath Device Controller[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mLocal File Systems (Pre)[0m.
+         Mounting [0;1;39mMount unit for amùn-ssm-agent, revision 11320[0m...
+         Mounting [0;1;39mMount unit for core20, revision 2599[0m...
+         Mounting [0;1;39mMount unit for core22, revision 2010[0m...
+         Mounting [0;1;39mMount unit for lxd, revision 32662[0m...
+         Mounting [0;1;39mMount unit for snapd, revision 24671[0m...
+         Starting [0;1;39mFile System Check on /dev/disk/by-label/UEFI[0m...
+[[0;32m  OK  [0m] Mounted [0;1;39mMount unit for amazon-ssm-agent, revision 11320[0m.
+[[0;32m  OK  [0m] Mounted [0;1;39mMount unit for core20, revision 2599[0m.
+[[0;32m  OK  [0m] Mounted [0;1;39mMount unit for core22, revision 2010[0m.
+[[0;32m  OK  [0m] Mounted [0;1;39mMount unit for snapd, revision 24671[0m.
+[[0;32m  OK  [0m] Mounted [0;1;39mMount unit for lxd, revision 32662[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mFile System Check on /dev/disk/by-label/UEFI[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mMounted snaps[0m.
+         Mounting [0;1;39m/boot/efi[0m...
+[[0;32m  OK  [0m] Mounted [0;1;39m/boot/efi[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mLocal File Systems[0m.
+         Starting [0;1;39mLoad AppArmor profiles[0m...
+         Starting [0;1;39mSet console font and keymap[0m...
+         Starting [0;1;39mCreate final runtùdir for shutdown pivot root[0m...
+         Starting [0;1;39mTell Plymouth To Write Out Runtime Data[0m...
+         Starting [0;1;39mCommit a transient machine-id on disk[0m...
+         Starting [0;1;39mCreate Volatile Files and Directories[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mSet console font and keymap[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mCreate final runtùe dir for shutdown pivot root[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mTell Plymouth To Write Out Runtime Data[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mCommit a transient machine-id on disk[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mCreate Volatile Files and Directories[0m.
+         Starting [0;1;39mNetwork Time Synchronization[0m...
+         Starting [0;1;39mUpdate UTMP about System Boot/Shutdown[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mUpdate UTMP about System Boot/Shutdown[0m.
+[[0;32m  OK  [0m] Started [0;1;39mNetwork Time Synchronization[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mSystem Time Set[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mSystem Time Synchronized[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mLoad AppArmor profiles[0m.
+         Starting [0;1;39mLoad AppArmor proùmanaged internally by snapd[0m...
+         Starting [0;1;39mCloud-init: Local Stage (pre-network)[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mLoad AppArmor proùs managed internally by snapd[0m.
+[    8.920750] cloud-init[391]: Cloud-init v. 24.4.1-0ubuntu0~20.04.3 running 'init-local' at Sun, 12 Apr 2026 03:13:20 +0000. Up 8.21 seconds.
+[[0;32m  OK  [0m] Finished [0;1;39mCloud-init: Local Stage (pre-network)[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mNetwork (Pre)[0m.
+         Starting [0;1;39mNetwork Service[0m...
+[[0;32m  OK  [0m] Started [0;1;39mNetwork Service[0m.
+         Starting [0;1;39mWait for Network to be Configured[0m...
+         Starting [0;1;39mNetwork Name Resolution[0m...
+[[0;32m  OK  [0m] Started [0;1;39mNetwork Name Resolution[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mNetwork[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mHost and Network Name Lookups[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mWait for Network to be Configured[0m.
+         Starting [0;1;39mCloud-init: Network Stage[0m...
+[   12.095411] cloud-init[437]: Cloud-init v. 24.4.1-0ubuntu0~20.04.3 running 'init' at Sun, 12 Apr 2026 03:13:24 +0000. Up 11.97 seconds.
+[   12.098199] cloud-init[437]: ci-info: ++++++++++++++++++++++++++++++++++++++Net device info++++++++++++++++++++++++++++++++++++++
+[   12.100703] cloud-init[437]: ci-info: +--------+------+----------------------------+---------------+--------+-------------------+
+[   12.103165] cloud-init[437]: ci-info: | Device |  Up  |          Address           |      Mask     | Scope  |     Hw-Address    |
+[   12.105633] cloud-init[437]: ci-info: +--------+------+----------------------------+---------------+--------+-------------------+
+[   12.108028] cloud-init[437]: ci-info: |  ens5  | True |        10.2.45.132         | 255.255.240.0 | global | 02:b8:26:b6:cc:4d |
+[   12.110430] cloud-init[437]: ci-info: |  ens5  | True | fe80::b8:26ff:feb6:cc4d/64 |       .       |  link  | 02:b8:26:b6:cc:4d |
+[   12.112887] cloud-init[437]: ci-info: |   lo   | True |         127.0.0.1          |   255.0.0.0   |  host  |         .         |
+[   12.115312] cloud-init[437]: ci-info: |   lo   | True |          ::1/128           |       .       |  host  |         .         |
+[   12.117755] cloud-init[437]: ci-info: +--------+------+----------------------------+---------------+--------+-------------------+
+[   12.120191] cloud-init[437]: ci-info: +++++++++++++++++++++++++++++Route IPv4 info+++++++++++++++++++++++++++++
+[   12.122317] cloud-init[437]: ci-info: +-------+-------------+-----------+-----------------+-----------+-------+
+[   12.124418] cloud-init[437]: ci-info: | Route | Destination |  Gateway  |     Genmask     | Interface | Flags |
+[   12.126551] cloud-init[437]: ci-info: +-------+-------------+-----------+-----------------+-----------+-------+
+[   12.128676] cloud-init[437]: ci-info: |   0   |   0.0.0.0   | 10.2.32.1 |     0.0.0.0     |    ens5   |   UG  |
+[   12.130795] cloud-init[437]: ci-info: |   1   |  10.2.32.0  |  0.0.0.0  |  255.255.240.0  |    ens5   |   U   |
+[   12.133056] cloud-init[437]: ci-info: |   2   |  10.2.32.1  |  0.0.0.0  | 255.255.255.255 |    ens5   |   UH  |
+[   12.135225] cloud-init[437]: ci-info: +-------+-------------+-----------+-----------------+-----------+-------+
+[   12.137392] cloud-init[437]: ci-info: +++++++++++++++++++Route IPv6 info+++++++++++++++++++
+[   12.139171] cloud-init[437]: ci-info: +-------+-------------+---------+-----------+-------+
+[   12.140967] cloud-init[437]: ci-info: | Route | Destination | Gateway | Interface | Flags |
+[   12.142720] cloud-init[437]: ci-info: +-------+-------------+---------+-----------+-------+
+[   12.144532] cloud-init[437]: ci-info: |   1   |  fe80::/64  |    ::   |    ens5   |   U   |
+[   12.146358] cloud-init[437]: ci-info: |   3   |    local    |    ::   |    ens5   |   U   |
+[   12.148140] cloud-init[437]: ci-info: |   4   |  multicast  |    ::   |    ens5   |   U   |
+[   12.149905] cloud-init[437]: ci-info: +-------+-------------+---------+-----------+-------+
+[   12.597477] cloud-init[437]: Generating public/private rsa key pair.
+[   12.599198] cloud-init[437]: Your identification has been saved in /etc/ssh/ssh_host_rsa_key
+[   12.601158] cloud-init[437]: Your public key has been saved in /etc/ssh/ssh_host_rsa_key.pub
+[   12.603047] cloud-init[437]: The key fingerprint is:
+[   12.604276] cloud-init[437]: SHA256:4GB7rl/OcGuoYfikjosZr/nnIDY60o88+SSE1xLvejQ root@ip-10-2-45-132
+[   12.606270] cloud-init[437]: The key's randomart image is:
+[   12.607520] cloud-init[437]: +---[RSA 3072]----+
+[   12.608651] cloud-init[437]: |                 |
+[   12.609713] cloud-init[437]: |                 |
+[   12.610770] cloud-init[437]: |  . o .          |
+[   12.611939] cloud-init[437]: | . = + .         |
+[   12.613062] cloud-init[437]: |. + + o S        |
+[   12.614132] cloud-init[437]: | o +Eo           |
+[   12.615250] cloud-init[437]: |o++o*.o.o        |
+[   12.616338] cloud-init[437]: |*O=@oo.*..       |
+[   12.617389] cloud-init[437]: |X*OBBo..+        |
+[   12.618454] cloud-init[437]: +----[SHA256]-----+
+[   12.619592] cloud-init[437]: Generating public/private ecdsa key pair.
+[   12.621031] cloud-init[437]: Your identification has been saved in /etc/ssh/ssh_host_ecdsa_key
+[   12.622943] cloud-init[437]: Your public key has been saved in /etc/ssh/ssh_host_ecdsa_key.pub
+[   12.624877] cloud-init[437]: The key fingerprint is:
+[   12.626010] cloud-init[437]: SHA256:fh3lbRV8q5WzJsJKfFShM/oc7joSnDFK7eLt7hNuP8Q root@ip-10-2-45-132
+[   12.628062] cloud-init[437]: The key's randomart image is:
+[   12.629274] cloud-init[437]: +---[ECDSA 256]---+
+[   12.630362] cloud-init[437]: |             .o. |
+[   12.631451] cloud-init[437]: |            .. .o|
+[   12.632523] cloud-init[437]: |      .    +. . =|
+[   12.633621] cloud-init[437]: |     . +  ..oo *.|
+[   12.634668] cloud-init[437]: |    . + S.o.. + =|
+[   12.635755] cloud-init[437]: |     o B E+=.+ + |
+[   12.636845] cloud-init[437]: |    . + * ++o o  |
+[   12.637916] cloud-init[437]: |     . * =.      |
+[   12.639023] cloud-init[437]: |      =++o+.     |
+[   12.640134] cloud-init[437]: +----[SHA256]-----+
+[   12.641178] cloud-init[437]: Generating public/private ed25519 key pair.
+[   12.642621] cloud-init[437]: Your identification has been saved in /etc/ssh/ssh_host_ed25519_key
+[   12.644558] cloud-init[437]: Your public key has been saved in /etc/ssh/ssh_host_ed25519_key.pub
+[   12.646774] cloud-init[437]: The key fingerprint is:
+[   12.648225] cloud-init[437]: SHA256:iPG+DloXSLkIj1mw5hNPoQgMENdJgoT8sPJKBS5npTA root@ip-10-2-45-132
+[   12.650343] cloud-init[437]: The key's randomart image is:
+[   12.651560] cloud-init[437]: +--[ED25519 256]--+
+[   12.652639] cloud-init[437]: |&+o+..           |
+[   12.653694] cloud-init[437]: |EO..=.           |
+[   12.654744] cloud-init[437]: |=**++            |
+[   12.655876] cloud-init[437]: |=OB= * .         |
+[   12.657026] cloud-init[437]: |=*+.+ + S        |
+[   12.658103] cloud-init[437]: | .o  . .         |
+[   12.659206] cloud-init[437]: |..  o o          |
+[   12.660427] cloud-init[437]: |.  o o .         |
+[   12.661578] cloud-init[437]: |  .  .o          |
+[   12.662653] cloud-init[437]: +----[SHA256]-----+
+[[0;32m  OK  [0m] Finished [0;1;39mCloud-init: Network Stage[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mCloud-config availability[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mNetwork is Online[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mSystem Initialization[0m.
+[[0;32m  OK  [0m] Started [0;1;39mACPI Events Check[0m.
+[[0;32m  OK  [0m] Started [0;1;39mDaily apt download activities[0m.
+[[0;32m  OK  [0m] Started [0;1;39mDaily apt upgrade and clean activities[0m.
+[[0;32m  OK  [0m] Started [0;1;39mPeriodic ext4 Onliùata Check for All Filesystems[0m.
+[[0;32m  OK  [0m] Started [0;1;39mDiscard unused blocks once a week[0m.
+[[0;32m  OK  [0m] Started [0;1;39mRefresh fwupd metadata regularly[0m.
+[[0;32m  OK  [0m] Started [0;1;39mDaily rotation of log files[0m.
+[[0;32m  OK  [0m] Started [0;1;39mDaily man-db regeneration[0m.
+[[0;32m  OK  [0m] Started [0;1;39mMessage of the Day[0m.
+[[0;32m  OK  [0m] Started [0;1;39mDaily Cleanup of Temporary Directories[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mPaths[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mTimers[0m.
+[[0;32m  OK  [0m] Listening on [0;1;39mACPID Listen Socket[0m.
+[[0;32m  OK  [0m] Listening on [0;1;39mcloud-init hotplug hook socket[0m.
+[[0;32m  OK  [0m] Listening on [0;1;39mD-Bus System Message Bus Socket[0m.
+[[0;32m  OK  [0m] Listening on [0;1;39mOpen-iSCSI iscsid Socket[0m.
+         Starting [0;1;39mSocket activation for snappy daemon[0m.
+[[0;32m  OK  [0m] Listening on [0;1;39mUUID daemon activation socket[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mRemote File Systems (Pre)[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mRemote File Systems[0m.
+         Starting [0;1;39mAvailability of block devices[0m...
+[[0;32m  OK  [0m] Listening on [0;1;39mSocket activation for snappy daemon[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mSockets[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mBasic System[0m.
+         Starting [0;1;39mAccounts Service[0m...
+[[0;32m  OK  [0m] Started [0;1;39mACPI event daemon[0m.
+         Starting [0;1;39mLSB: automatic crash report generation[0m...
+         Starting [0;1;39mDeferred execution scheduler[0m...
+[[0;32m  OK  [0m] Started [0;1;39mRegular background program processing daemon[0m.
+[[0;32m  OK  [0m] Started [0;1;39mD-Bus System Message Bus[0m.
+[[0;32m  OK  [0m] Started [0;1;39mSave initial kernel messages after boot[0m.
+         Starting [0;1;39mRemove Stale Onliùt4 Metadata Check Snapshots[0m...
+         Starting [0;1;39mEC2 Instance Connect Host Key Harvesting[0m...
+         Starting [0;1;39mRecord successful boot for GRUB[0m...
+[[0;32m  OK  [0m] Started [0;1;39mirqbalance daemon[0m.
+         Starting [0;1;39mDispatcher daemon for systemd-networkd[0m...
+         Starting [0;1;39mAuthorization Manager[0m...
+         Starting [0;1;39mPollinate to seedùudo random number generator[0m...
+         Starting [0;1;39mSystem Logging Service[0m...
+[[0;32m  OK  [0m] Reached target [0;1;39mLogin Prompts (Pre)[0m.
+         Starting [0;1;39mWait until snapd is fully seeded[0m...
+         Starting [0;1;39mSnap Daemon[0m...
+         Starting [0;1;39mLogin Service[0m...
+         Starting [0;1;39mPermit User Sessions[0m...
+         Starting [0;1;39mDisk Manager[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mAvailability of block devices[0m.
+[[0;32m  OK  [0m] Started [0;1;39mDeferred execution scheduler[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mRemove Stale Onliùext4 Metadata Check Snapshots[0m.
+[[0;32m  OK  [0m] Started [0;1;39mSystem Logging Service[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mPermit User Sessions[0m.
+[[0;32m  OK  [0m] Started [0;1;39mLSB: automatic crash report generation[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mRecord successful boot for GRUB[0m.
+[[0;32m  OK  [0m] Started [0;1;39mAuthorization Manager[0m.
+[[0;32m  OK  [0m] Started [0;1;39mLogin Service[0m.
+         Starting [0;1;39mModem Manager[0m...
+         Starting [0;1;39mGRUB failed boot detection[0m...
+         Starting [0;1;39mHold until boot process finishes up[0m...
+         Starting [0;1;39mTerminate Plymouth Boot Screen[0m...
+         Starting [0;1;39mHostname Service[0m...
+[[0;32m  OK  [0m] Started [0;1;39mUnattended Upgrades Shutdown[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mHold until boot process finishes up[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mTerminate Plymouth Boot Screen[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mGRUB failed boot detection[0m.
+[[0;32m  OK  [0m] Started [0;1;39mAccounts Service[0m.
+[[0;32m  OK  [0m] Started [0;1;39mSerial Getty on ttyS0[0m.
+         Starting [0;1;39mSet console scheme[0m...
+[[0;32m  OK  [0m] Started [0;1;39mDisk Manager[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mPollinate to seedùseudo random number generator[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mSet console scheme[0m.
+[[0;32m  OK  [0m] Created slice [0;1;39msystem-getty.slice[0m.
+[[0;32m  OK  [0m] Started [0;1;39mGetty on tty1[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mLogin Prompts[0m.
+[[0;32m  OK  [0m] Started [0;1;39mModem Manager[0m.
+[[0;32m  OK  [0m] Started [0;1;39mDispatcher daemon for systemd-networkd[0m.
+[[0;32m  OK  [0m] Started [0;1;39mHostname Service[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mEC2 Instance Connect Host Key Harvesting[0m.
+         Starting [0;1;39mOpenBSD Secure Shell server[0m...
+[[0;32m  OK  [0m] Started [0;1;39mOpenBSD Secure Shell server[0m.
+
+Ubuntu 20.04.6 LTS ip-10-2-45-132 ttyS0
+
+ip-10-2-45-132 login: [[0;32m  OK  [0m] Listening on [0;1;39mSocket unix for snap application lxd.daemon[0m.
+         Starting [0;1;39mService for snap application lxd.activate[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mService for snap application lxd.activate[0m.
+[[0;32m  OK  [0m] Started [0;1;39msnap.lxd.hook.confù-4429-88cd-611e1f095399.scope[0m.
+[[0;32m  OK  [0m] Started [0;1;39mService for snap aùon-ssm-agent.amazon-ssm-agent[0m.
+         Starting [0;1;39mTime & Date Service[0m...
+[[0;32m  OK  [0m] Started [0;1;39mTime & Date Service[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mWait until snapd is fully seeded[0m.
+         Starting [0;1;39mCloud-init: Config Stage[0m...
+[   49.226127] cloud-init[1331]: Cloud-init v. 24.4.1-0ubuntu0~20.04.3 running 'modules:config' at Sun, 12 Apr 2026 03:14:01 +0000. Up 48.62 seconds.
+[[0;32m  OK  [0m] Finished [0;1;39mCloud-init: Config Stage[0m.
+         Starting [0;1;39mEC2 instance hibernation setup agent[0m...
+[[0;32m  OK  [0m] Started [0;1;39mEC2 instance hibernation setup agent[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mMulti-User System[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mGraphical Interface[0m.
+         Starting [0;1;39mCloud-init: Final Stage[0m...
+         Starting [0;1;39mUpdate UTMP about System Runlevel Changes[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mUpdate UTMP about System Runlevel Changes[0m.
+         Starting [0;1;39mUpdate APT News[0m...
+         Starting [0;1;39mUpdate the local ESM caches[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mUpdate the local ESM caches[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mUpdate APT News[0m.
+[   81.868653] cloud-init[1346]: Err:1 http://security.ubuntu.com/ubuntu focal-security InRelease
+[   81.870702] cloud-init[1346]:   Could not connect to security.ubuntu.com:80 (91.189.91.82). - connect (113: No route to host) Cannot initiate the connection to security.ubuntu.com:80 (2620:2d:4000:1::102). - connect (101: Network is unreachable) Cannot initiate the connection to security.ubuntu.com:80 (2620:2d:4002:1::102). - connect (101: Network is unreachable) Cannot initiate the connection to security.ubuntu.com:80 (2620:2d:4002:1::101). - connect (101: Network is unreachable) Cannot initiate the connection to security.ubuntu.com:80 (2620:2d:4000:1::103). - connect (101: Network is unreachable) Cannot initiate the connection to security.ubuntu.com:80 (2620:2d:4002:1::103). - connect (101: Network is unreachable) Cannot initiate the connection to security.ubuntu.com:80 (2a06:bc80:0:1000::17). - connect (101: Network is unreachable) Cannot initiate the connection to security.ubuntu.com:80 (2620:2d:4000:1::101). - connect (101: Network is unreachable) Cannot initiate the conne[2026-04-12T03:14:34.649292]ction to security.ubuntu.com:80 (2a06:bc80:0:1000::16). - connect (101: Network is unreachable) Could not connect to security.ubuntu.com:80 (185.125.190.82). - connect (113: No route to host) Could not connect to security.ubuntu.com:80 (91.189.91.83). - connect (113: No route to host) Could not connect to security.ubuntu.com:80 (91.189.92.22). - connect (113: No route to host) Could not connect to security.ubuntu.com:80 (185.125.190.81), connection timed out Could not connect to security.ubuntu.com:80 (91.189.92.23), connection timed out Could not connect to security.ubuntu.com:80 (185.125.190.83), connection timed out Could not connect to security.ubuntu.com:80 (91.189.91.81), connection timed out
+[   82.597934] cloud-init[1346]: Err:2 http://us-east-1.ec2.archive.ubuntu.com/ubuntu focal InRelease
+[   82.600478] cloud-init[1346]:   Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c01:ed0c:fdfa:1470:afc0). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c00:7447:9a97:fa56:cd92). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c00:e093:e2e5:23b4:529f). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c02:b55:260f:8030:b812). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c04:b8fe:122c:bb55:6b84). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c05:17c8:ad29:43bf:eb48). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1[2026-04-12T03:14:35.449103].ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c02:7669:c120:50a2:9af4). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c03:edb9:571f:f204:4ac8). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c00:2637:a32b:ccef:30d5). - connect (101: Network is unreachable) Could not connect to us-east-1.ec2.archive.ubuntu.com:80 (3.209.10.109). - connect (113: No route to host) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c01:32a9:41b2:cfa3:904a). - connect (101: Network is unreachable) Could not connect to us-east-1.ec2.archive.ubuntu.com:80 (52.207.133.243). - connect (113: No route to host) Could not connect to us-east-1.ec2.archive.ubuntu.com:80 (34.201.250.36). - connect (113: No route to host) Could not connect to us-east-1.ec2.archive.ubuntu.com:80 (3.87.126.146). - connect (113: No route to h[2026-04-12T03:14:35.449144]ost) Could not connect to us-east-1.ec2.archive.ubuntu.com:80 (54.144.148.213). - connect (113: No route to host) Could not connect to us-east-1.ec2.archive.ubuntu.com:80 (54.165.17.230). - connect (113: No route to host) Could not connect to us-east-1.ec2.archive.ubuntu.com:80 (54.87.19.168), connection timed out Could not connect to us-east-1.ec2.archive.ubuntu.com:80 (52.91.65.63), connection timed out Could not connect to us-east-1.ec2.archive.ubuntu.com:80 (18.232.150.247), connection timed out Could not connect to us-east-1.ec2.archive.ubuntu.com:80 (34.237.137.22), connection timed out
+[   82.644810] cloud-init[1346]: Err:3 http://us-east-1.ec2.archive.ubuntu.com/ubuntu focal-updates InRelease
+[   82.646881] cloud-init[1346]:   Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c01:ed0c:fdfa:1470:afc0). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c00:7447:9a97:fa56:cd92). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c00:e093:e2e5:23b4:529f). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c02:b55:260f:8030:b812). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c04:b8fe:122c:bb55:6b84). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c05:17c8:ad29:43bf:eb48). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1[2026-04-12T03:14:35.449210].ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c02:7669:c120:50a2:9af4). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c03:edb9:571f:f204:4ac8). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c00:2637:a32b:ccef:30d5). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c01:32a9:41b2:cfa3:904a). - connect (101: Network is unreachable)
+[   82.673565] cloud-init[1346]: Err:4 http://us-east-1.ec2.archive.ubuntu.com/ubuntu focal-backports InRelease
+[   82.675694] cloud-init[1346]:   Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c01:ed0c:fdfa:1470:afc0). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c00:7447:9a97:fa56:cd92). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c00:e093:e2e5:23b4:529f). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c02:b55:260f:8030:b812). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c04:b8fe:122c:bb55:6b84). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c05:17c8:ad29:43bf:eb48). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1[2026-04-12T03:14:35.449265].ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c02:7669:c120:50a2:9af4). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c03:edb9:571f:f204:4ac8). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c00:2637:a32b:ccef:30d5). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c01:32a9:41b2:cfa3:904a). - connect (101: Network is unreachable)
+[   83.324793] cloud-init[1346]: Reading package lists...
+[   83.335528] cloud-init[1346]: W: Failed to fetch http://us-east-1.ec2.archive.ubuntu.com/ubuntu/dists/focal/InRelease  Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c01:ed0c:fdfa:1470:afc0). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c00:7447:9a97:fa56:cd92). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c00:e093:e2e5:23b4:529f). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c02:b55:260f:8030:b812). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c04:b8fe:122c:bb55:6b84). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c05:17c8:ad29:43bf:eb4[2026-04-12T03:14:36.150460]8). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c02:7669:c120:50a2:9af4). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c03:edb9:571f:f204:4ac8). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c00:2637:a32b:ccef:30d5). - connect (101: Network is unreachable) Could not connect to us-east-1.ec2.archive.ubuntu.com:80 (3.209.10.109). - connect (113: No route to host) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c01:32a9:41b2:cfa3:904a). - connect (101: Network is unreachable) Could not connect to us-east-1.ec2.archive.ubuntu.com:80 (52.207.133.243). - connect (113: No route to host) Could not connect to us-east-1.ec2.archive.ubuntu.com:80 (34.201.250.36). - connect (113: No route to host) Could not conne[2026-04-12T03:14:36.150488]ct to us-east-1.ec2.archive.ubuntu.com:80 (3.87.126.146). - connect (113: No route to host) Could not connect to us-east-1.ec2.archive.ubuntu.com:80 (54.144.148.213). - connect (113: No route to host) Could not connect to us-east-1.ec2.archive.ubuntu.com:80 (54.165.17.230). - connect (113: No route to host) Could not connect to us-east-1.ec2.archive.ubuntu.com:80 (54.87.19.168), connection timed out Could not connect to us-east-1.ec2.archive.ubuntu.com:80 (52.91.65.63), connection timed out Could not connect to us-east-1.ec2.archive.ubuntu.com:80 (18.232.150.247), connection timed out Could not connect to us-east-1.ec2.archive.ubuntu.com:80 (34.237.137.22), connection timed out
+[   83.356982] cloud-init[1346]: W: Failed to fetch http://us-east-1.ec2.archive.ubuntu.com/ubuntu/dists/focal-updates/InRelease  Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c01:ed0c:fdfa:1470:afc0). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c00:7447:9a97:fa56:cd92). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c00:e093:e2e5:23b4:529f). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c02:b55:260f:8030:b812). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c04:b8fe:122c:bb55:6b84). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c05:17c8:ad29:[2026-04-12T03:14:36.150549]43bf:eb48). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c02:7669:c120:50a2:9af4). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c03:edb9:571f:f204:4ac8). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c00:2637:a32b:ccef:30d5). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c01:32a9:41b2:cfa3:904a). - connect (101: Network is unreachable)
+[   83.374069] cloud-init[1346]: W: Failed to fetch http://us-east-1.ec2.archive.ubuntu.com/ubuntu/dists/focal-backports/InRelease  Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c01:ed0c:fdfa:1470:afc0). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c00:7447:9a97:fa56:cd92). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c00:e093:e2e5:23b4:529f). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c02:b55:260f:8030:b812). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c04:b8fe:122c:bb55:6b84). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c05:17c8:ad2[2026-04-12T03:14:36.250646]9:43bf:eb48). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c02:7669:c120:50a2:9af4). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c03:edb9:571f:f204:4ac8). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c00:2637:a32b:ccef:30d5). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c01:32a9:41b2:cfa3:904a). - connect (101: Network is unreachable)
+[   83.390457] cloud-init[1346]: W: Failed to fetch http://security.ubuntu.com/ubuntu/dists/focal-security/InRelease  Could not connect to security.ubuntu.com:80 (91.189.91.82). - connect (113: No route to host) Cannot initiate the connection to security.ubuntu.com:80 (2620:2d:4000:1::102). - connect (101: Network is unreachable) Cannot initiate the connection to security.ubuntu.com:80 (2620:2d:4002:1::102). - connect (101: Network is unreachable) Cannot initiate the connection to security.ubuntu.com:80 (2620:2d:4002:1::101). - connect (101: Network is unreachable) Cannot initiate the connection to security.ubuntu.com:80 (2620:2d:4000:1::103). - connect (101: Network is unreachable) Cannot initiate the connection to security.ubuntu.com:80 (2620:2d:4002:1::103). - connect (101: Network is unreachable) Cannot initiate the connection to security.ubuntu.com:80 (2a06:bc80:0:1000::17). - connect (101: Network is unreachable) Cannot initiate the connection to security.ubuntu.com:80 (2620[2026-04-12T03:14:36.250693]:2d:4000:1::101). - connect (101: Network is unreachable) Cannot initiate the connection to security.ubuntu.com:80 (2a06:bc80:0:1000::16). - connect (101: Network is unreachable) Could not connect to security.ubuntu.com:80 (185.125.190.82). - connect (113: No route to host) Could not connect to security.ubuntu.com:80 (91.189.91.83). - connect (113: No route to host) Could not connect to security.ubuntu.com:80 (91.189.92.22). - connect (113: No route to host) Could not connect to security.ubuntu.com:80 (185.125.190.81), connection timed out Could not connect to security.ubuntu.com:80 (91.189.92.23), connection timed out Could not connect to security.ubuntu.com:80 (185.125.190.83), connection timed out Could not connect to security.ubuntu.com:80 (91.189.91.81), connection timed out
+[   83.460662] cloud-init[1346]: W: Some index files failed to download. They have been ignored, or old ones used instead.
+[   83.508563] cloud-init[1346]: Reading package lists...
+[   83.600457] cloud-init[1346]: Building dependency tree...
+[   83.602307] cloud-init[1346]: Reading state information...
+[   83.686299] cloud-init[1346]: apt is already the newest version (2.0.11).
+[   83.687869] cloud-init[1346]: apt set to manually installed.
+[   83.689193] cloud-init[1346]: gnupg is already the newest version (2.2.19-3ubuntu2.4).
+[   83.690871] cloud-init[1346]: gnupg set to manually installed.
+[   83.692194] cloud-init[1346]: software-properties-common is already the newest version (0.99.9.12).
+[   83.694098] cloud-init[1346]: software-properties-common set to manually installed.
+[   83.695718] cloud-init[1346]: wget is already the newest version (1.20.3-1ubuntu2.1).
+[   83.697398] cloud-init[1346]: wget set to manually installed.
+[   83.698641] cloud-init[1346]: 0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+[   83.713571] cloud-init[1346]: gpg: no valid OpenPGP data found.
+[   83.738622] cloud-init[1346]: deb [signed-by=/etc/apt/keyrings/grafana.gpg] https://apt.grafana.com stable main
+         Starting [0;1;39mUpdate APT News[0m...
+         Starting [0;1;39mUpdate the local ESM caches[0m...
+[   99.092858] cloud-init[1346]: Err:1 https://apt.grafana.com stable InRelease
+[   99.094604] cloud-init[1346]:   Cannot initiate the connection to apt.grafana.com:443 (2a04:4e42:78::729). - connect (101: Network is unreachable) Could not connect to apt.grafana.com:443 (146.75.34.217). - connect (113: No route to host)
+[[0;32m  OK  [0m] Finished [0;1;39mUpdate the local ESM caches[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mUpdate APT News[0m.
+[  115.845410] cloud-init[1346]: Err:2 http://security.ubuntu.com/ubuntu focal-security InRelease
+[  115.846820] cloud-init[1346]:   Cannot initiate the connection to security.ubuntu.com:80 (2a06:bc80:0:1000::16). - connect (101: Network is unreachable) Cannot initiate the connection to security.ubuntu.com:80 (2620:2d:4000:1::101). - connect (101: Network is unreachable) Cannot initiate the connection to security.ubuntu.com:80 (2a06:bc80:0:1000::17). - connect (101: Network is unreachable) Cannot initiate the connection to security.ubuntu.com:80 (2620:2d:4002:1::103). - connect (101: Network is unreachable) Cannot initiate the connection to security.ubuntu.com:80 (2620:2d:4000:1::103). - connect (101: Network is unreachable) Cannot initiate the connection to security.ubuntu.com:80 (2620:2d:4002:1::101). - connect (101: Network is unreachable) Could not connect to security.ubuntu.com:80 (91.189.91.83). - connect (113: No route to host) Cannot initiate the connection to security.ubuntu.com:80 (2620:2d:4002:1::102). - connect (101: Network is unreachable) Cannot initiate the conn[2026-04-12T03:15:08.649521]ection to security.ubuntu.com:80 (2620:2d:4000:1::102). - connect (101: Network is unreachable) Could not connect to security.ubuntu.com:80 (91.189.92.22). - connect (113: No route to host) Could not connect to security.ubuntu.com:80 (91.189.92.23). - connect (113: No route to host) Could not connect to security.ubuntu.com:80 (91.189.91.82). - connect (113: No route to host) Could not connect to security.ubuntu.com:80 (91.189.91.81). - connect (113: No route to host) Could not connect to security.ubuntu.com:80 (185.125.190.83), connection timed out Could not connect to security.ubuntu.com:80 (185.125.190.81), connection timed out Could not connect to security.ubuntu.com:80 (185.125.190.82), connection timed out
+[  116.348850] cloud-init[1346]: Err:3 http://us-east-1.ec2.archive.ubuntu.com/ubuntu focal InRelease
+[  116.350839] cloud-init[1346]:   Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c01:ed0c:fdfa:1470:afc0). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c00:7447:9a97:fa56:cd92). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c00:e093:e2e5:23b4:529f). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c02:b55:260f:8030:b812). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c04:b8fe:122c:bb55:6b84). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c05:17c8:ad29:43bf:eb48). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1[2026-04-12T03:15:09.149542].ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c02:7669:c120:50a2:9af4). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c03:edb9:571f:f204:4ac8). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c00:2637:a32b:ccef:30d5). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c01:32a9:41b2:cfa3:904a). - connect (101: Network is unreachable) Could not connect to us-east-1.ec2.archive.ubuntu.com:80 (3.87.126.146). - connect (113: No route to host) Could not connect to us-east-1.ec2.archive.ubuntu.com:80 (54.144.148.213). - connect (113: No route to host) Could not connect to us-east-1.ec2.archive.ubuntu.com:80 (34.237.137.22). - connect (113: No route to host) Could not connect to us-east-1.ec2.archive.ubuntu.com:80 (18.232.150.247). - connect (113: No route to[2026-04-12T03:15:09.149565] host) Could not connect to us-east-1.ec2.archive.ubuntu.com:80 (34.201.250.36). - connect (113: No route to host) Could not connect to us-east-1.ec2.archive.ubuntu.com:80 (52.91.65.63). - connect (113: No route to host) Could not connect to us-east-1.ec2.archive.ubuntu.com:80 (54.165.17.230). - connect (113: No route to host) Could not connect to us-east-1.ec2.archive.ubuntu.com:80 (52.207.133.243). - connect (113: No route to host) Could not connect to us-east-1.ec2.archive.ubuntu.com:80 (54.87.19.168), connection timed out Could not connect to us-east-1.ec2.archive.ubuntu.com:80 (3.209.10.109), connection timed out
+[  116.394932] cloud-init[1346]: Err:4 http://us-east-1.ec2.archive.ubuntu.com/ubuntu focal-updates InRelease
+[  116.396946] cloud-init[1346]:   Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c01:ed0c:fdfa:1470:afc0). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c00:7447:9a97:fa56:cd92). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c00:e093:e2e5:23b4:529f). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c02:b55:260f:8030:b812). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c04:b8fe:122c:bb55:6b84). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c05:17c8:ad29:43bf:eb48). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1[2026-04-12T03:15:09.249499].ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c02:7669:c120:50a2:9af4). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c03:edb9:571f:f204:4ac8). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c00:2637:a32b:ccef:30d5). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c01:32a9:41b2:cfa3:904a). - connect (101: Network is unreachable)
+[  116.414037] cloud-init[1346]: Err:5 http://us-east-1.ec2.archive.ubuntu.com/ubuntu focal-backports InRelease
+[  116.425097] cloud-init[1346]:   Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c01:ed0c:fdfa:1470:afc0). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c00:7447:9a97:fa56:cd92). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c00:e093:e2e5:23b4:529f). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c02:b55:260f:8030:b812). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c04:b8fe:122c:bb55:6b84). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c05:17c8:ad29:43bf:eb48). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1[2026-04-12T03:15:09.249565].ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c02:7669:c120:50a2:9af4). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c03:edb9:571f:f204:4ac8). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c00:2637:a32b:ccef:30d5). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c01:32a9:41b2:cfa3:904a). - connect (101: Network is unreachable)
+[  117.050356] cloud-init[1346]: Reading package lists...
+[  117.060623] cloud-init[1346]: W: Failed to fetch http://us-east-1.ec2.archive.ubuntu.com/ubuntu/dists/focal/InRelease  Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c01:ed0c:fdfa:1470:afc0). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c00:7447:9a97:fa56:cd92). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c00:e093:e2e5:23b4:529f). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c02:b55:260f:8030:b812). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c04:b8fe:122c:bb55:6b84). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c05:17c8:ad29:43bf:eb4[2026-04-12T03:15:09.849519]8). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c02:7669:c120:50a2:9af4). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c03:edb9:571f:f204:4ac8). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c00:2637:a32b:ccef:30d5). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c01:32a9:41b2:cfa3:904a). - connect (101: Network is unreachable) Could not connect to us-east-1.ec2.archive.ubuntu.com:80 (3.87.126.146). - connect (113: No route to host) Could not connect to us-east-1.ec2.archive.ubuntu.com:80 (54.144.148.213). - connect (113: No route to host) Could not connect to us-east-1.ec2.archive.ubuntu.com:80 (34.237.137.22). - connect (113: No route to host) Could not conne[2026-04-12T03:15:09.849570]ct to us-east-1.ec2.archive.ubuntu.com:80 (18.232.150.247). - connect (113: No route to host) Could not connect to us-east-1.ec2.archive.ubuntu.com:80 (34.201.250.36). - connect (113: No route to host) Could not connect to us-east-1.ec2.archive.ubuntu.com:80 (52.91.65.63). - connect (113: No route to host) Could not connect to us-east-1.ec2.archive.ubuntu.com:80 (54.165.17.230). - connect (113: No route to host) Could not connect to us-east-1.ec2.archive.ubuntu.com:80 (52.207.133.243). - connect (113: No route to host) Could not connect to us-east-1.ec2.archive.ubuntu.com:80 (54.87.19.168), connection timed out Could not connect to us-east-1.ec2.archive.ubuntu.com:80 (3.209.10.109), connection timed out
+[  117.066276] cloud-init[1346]: W: Failed to fetch http://us-east-1.ec2.archive.ubuntu.com/ubuntu/dists/focal-updates/InRelease  Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c01:ed0c:fdfa:1470:afc0). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c00:7447:9a97:fa56:cd92). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c00:e093:e2e5:23b4:529f). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c02:b55:260f:8030:b812). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c04:b8fe:122c:bb55:6b84). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c05:17c8:ad29:[2026-04-12T03:15:09.949525]43bf:eb48). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c02:7669:c120:50a2:9af4). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c03:edb9:571f:f204:4ac8). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c00:2637:a32b:ccef:30d5). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c01:32a9:41b2:cfa3:904a). - connect (101: Network is unreachable)
+[  117.092508] cloud-init[1346]: W: Failed to fetch http://us-east-1.ec2.archive.ubuntu.com/ubuntu/dists/focal-backports/InRelease  Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c01:ed0c:fdfa:1470:afc0). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c00:7447:9a97:fa56:cd92). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c00:e093:e2e5:23b4:529f). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c02:b55:260f:8030:b812). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c04:b8fe:122c:bb55:6b84). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c05:17c8:ad2[2026-04-12T03:15:09.949583]9:43bf:eb48). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c02:7669:c120:50a2:9af4). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c03:edb9:571f:f204:4ac8). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c00:2637:a32b:ccef:30d5). - connect (101: Network is unreachable) Cannot initiate the connection to us-east-1.ec2.archive.ubuntu.com:80 (2600:1f18:5c55:4c01:32a9:41b2:cfa3:904a). - connect (101: Network is unreachable)
+[  117.105101] cloud-init[1346]: W: Failed to fetch http://security.ubuntu.com/ubuntu/dists/focal-security/InRelease  Cannot initiate the connection to security.ubuntu.com:80 (2a06:bc80:0:1000::16). - connect (101: Network is unreachable) Cannot initiate the connection to security.ubuntu.com:80 (2620:2d:4000:1::101). - connect (101: Network is unreachable) Cannot initiate the connection to security.ubuntu.com:80 (2a06:bc80:0:1000::17). - connect (101: Network is unreachable) Cannot initiate the connection to security.ubuntu.com:80 (2620:2d:4002:1::103). - connect (101: Network is unreachable) Cannot initiate the connection to security.ubuntu.com:80 (2620:2d:4000:1::103). - connect (101: Network is unreachable) Cannot initiate the connection to security.ubuntu.com:80 (2620:2d:4002:1::101). - connect (101: Network is unreachable) Could not connect to security.ubuntu.com:80 (91.189.91.83). - connect (113: No route to host) Cannot initiate the connection to security.ubuntu.com:80 (262[2026-04-12T03:15:09.949626]0:2d:4002:1::102). - connect (101: Network is unreachable) Cannot initiate the connection to security.ubuntu.com:80 (2620:2d:4000:1::102). - connect (101: Network is unreachable) Could not connect to security.ubuntu.com:80 (91.189.92.22). - connect (113: No route to host) Could not connect to security.ubuntu.com:80 (91.189.92.23). - connect (113: No route to host) Could not connect to security.ubuntu.com:80 (91.189.91.82). - connect (113: No route to host) Could not connect to security.ubuntu.com:80 (91.189.91.81). - connect (113: No route to host) Could not connect to security.ubuntu.com:80 (185.125.190.83), connection timed out Could not connect to security.ubuntu.com:80 (185.125.190.81), connection timed out Could not connect to security.ubuntu.com:80 (185.125.190.82), connection timed out
+[  117.178529] cloud-init[1346]: W: Failed to fetch https://apt.grafana.com/dists/stable/InRelease  Cannot initiate the connection to apt.grafana.com:443 (2a04:4e42:78::729). - connect (101: Network is unreachable) Could not connect to apt.grafana.com:443 (146.75.34.217). - connect (113: No route to host)
+[  117.188822] cloud-init[1346]: W: Some index files failed to download. They have been ignored, or old ones used instead.
+[  117.237553] cloud-init[1346]: Reading package lists...
+[  117.331339] cloud-init[1346]: Building dependency tree...
+[  117.333161] cloud-init[1346]: Reading state information...
+[  117.345018] cloud-init[1346]: E: Unable to locate package grafana
+[  117.559894] cloud-init[1346]: Failed to enable unit: Unit file grafana-server.service does not exist.
+[  117.565649] cloud-init[1346]: Failed to start grafana-server.service: Unit grafana-server.service not found.
+[  117.570486] cloud-init[1346]: --2026-04-12 03:15:10--  https://s3.amazonaws.com/amazoncloudwatch-agent/ubuntu/amd64/latest/amazon-cloudwatch-agent.deb
+[  117.576554] cloud-init[1346]: Resolving s3.amazonaws.com (s3.amazonaws.com)... 52.217.89.254, 16.182.33.168, 52.216.213.152, ...
+[  117.579384] cloud-init[1346]: Connecting to s3.amazonaws.com (s3.amazonaws.com)|52.217.89.254|:443... failed: No route to host.
+[  117.582153] cloud-init[1346]: Connecting to s3.amazonaws.com (s3.amazonaws.com)|16.182.33.168|:443... failed: No route to host.
+[  117.584864] cloud-init[1346]: Connecting to s3.amazonaws.com (s3.amazonaws.com)|52.216.213.152|:443... failed: No route to host.
+[  118.612735] cloud-init[1346]: Connecting to s3.amazonaws.com (s3.amazonaws.com)|52.216.218.112|:443... failed: No route to host.
+[  119.636778] cloud-init[1346]: Connecting to s3.amazonaws.com (s3.amazonaws.com)|16.15.245.141|:443... failed: No route to host.
+[  122.676691] cloud-init[1346]: Connecting to s3.amazonaws.com (s3.amazonaws.com)|52.216.41.200|:443... failed: No route to host.
+[  123.700696] cloud-init[1346]: Connecting to s3.amazonaws.com (s3.amazonaws.com)|52.216.29.110|:443... failed: No route to host.
+[  126.740740] cloud-init[1346]: Connecting to s3.amazonaws.com (s3.amazonaws.com)|3.5.13.105|:443... failed: No route to host.
+[  126.786009] cloud-init[1346]: dpkg: error: cannot access archive './amazon-cloudwatch-agent.deb': No such file or directory
+[  126.789654] cloud-init[1346]: /var/lib/cloud/instance/scripts/part-001: line 18: /opt/aws/amazon-cloudwatch-agent/bin/config.json: No such file or directory
+[  126.797034] cloud-init[1346]: usermod: group 'grafana' does not exist
+[  126.799928] cloud-init[1346]: chmod: cannot access '/var/log/grafana/grafana.log': No such file or directory
+[  126.802878] cloud-init[1346]: /var/lib/cloud/instance/scripts/part-001: line 44: /opt/aws/amazon-cloudwatch-agent/bin/amazon-cloudwatch-agent-ctl: No such file or directory
+[  126.807235] cloud-init[1346]: Cloud-init v. 24.4.1-0ubuntu0~20.04.3 running 'modules:final' at Sun, 12 Apr 2026 03:14:02 +0000. Up 49.87 seconds.
+[  126.810244] cloud-init[1346]: 2026-04-12 03:15:19,560 - cc_scripts_user.py[WARNING]: Failed to run module scripts_user (scripts in /var/lib/cloud/instance/scripts)
+[  126.814438] cloud-init[1346]: 2026-04-12 03:15:19,567 - log_util.py[WARNING]: Running module scripts_user (<module 'cloudinit.config.cc_scripts_user' from '/usr/lib/python3/dist-packages/cloudinit/config/cc_scripts_user.py'>) failed
+ci-info: no authorized SSH keys fingerprints found for user ubuntu.
+<14>Apr 12 03:15:19 cloud-init: #############################################################
+<14>Apr 12 03:15:19 cloud-init: -----BEGIN SSH HOST KEY FINGERPRINTS-----
+<14>Apr 12 03:15:19 cloud-init: 256 SHA256:fh3lbRV8q5WzJsJKfFShM/oc7joSnDFK7eLt7hNuP8Q root@ip-10-2-45-132 (ECDSA)
+<14>Apr 12 03:15:19 cloud-init: 256 SHA256:iPG+DloXSLkIj1mw5hNPoQgMENdJgoT8sPJKBS5npTA root@ip-10-2-45-132 (ED25519)
+<14>Apr 12 03:15:19 cloud-init: 3072 SHA256:4GB7rl/OcGuoYfikjosZr/nnIDY60o88+SSE1xLvejQ root@ip-10-2-45-132 (RSA)
+<14>Apr 12 03:15:19 cloud-init: -----END SSH HOST KEY FINGERPRINTS-----
+<14>Apr 12 03:15:19 cloud-init: #############################################################
+-----BEGIN SSH HOST KEY KEYS-----
+ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBAaN06TkVkTKpCqe5cFMMpuGo1qEuiRHMTkqaT5n5sx5LseLBmZbgtwKI8nnr+clXt4dy+x7toqYqdgcKA2FizI= root@ip-10-2-45-132
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIFHLNuY0iEl4jo7FhRqXiB/ujb+ogw3LphiAm1DREEgJ root@ip-10-2-45-132
+ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQCXiFeO/NfWeYaQWp+WO93X4bIIeBgnSxJ8DZfpLTyHmWYIbrJIhYfFYyQdNpVHE8as8ILeKjKlyKQKx4QyTB6aPJgPjQt0IhsylTMo3/liu9W/DdoHrSjmuoJBTee0LtuYL7RImsj+ozKLugaJZkSNhl8w4lrRItXL/a7qmlpcJAW5iVAbeR06uaSQixtmpTvtdTpYEiWLTG4u4AaSK9hugf8snVJkxtWBWNYu8Ser05SEP0kCPHoZ2GpWabjwe2XeMlQ9FOYvtFs83utSkm8xVYACJAjiC830v79/YCGtDC65XOrbSwaa6meDp+HaGZmk/YY+6CH3tHwbITSs9uR+aUuiHwAqlz6JamBNh/uT0b9L8kmYHafeUfezgXUKbOSjawVvpG570tzJ4irhX0rWAMy5JIikdN9tVeTNVatC9cAp1zgfYe/iiyxFU3HiQfFW5tkuVrWcgzbtcTgp1PCqy4n8RZ34vO5FEu0+sDRMM43YecGyFY9we+FaakMeaNc= root@ip-10-2-45-132
+-----END SSH HOST KEY KEYS-----
+[  126.893297] cloud-init[1346]: Cloud-init v. 24.4.1-0ubuntu0~20.04.3 finished at Sun, 12 Apr 2026 03:15:19 +0000. Datasource DataSourceEc2Local.  Up 126.88 seconds
+[[0;1;31mFAILED[0m] Failed to start [0;1;39mCloud-init: Final Stage[0m.
+See 'systemctl status cloud-final.service' for details.
+[[0;32m  OK  [0m] Reached target [0;1;39mCloud-init target[0m.
+

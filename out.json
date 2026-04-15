@@ -1,0 +1,1 @@
+{"statusCode": 200, "body": "{\"message\": \"IP blocked successfully\", \"ip\": \"10.0.9.75\", \"auto_unblock_hours\": 5, \"notification\": \"Email alert sent\"}"}
